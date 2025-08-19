@@ -1,0 +1,1 @@
+This Game is design the using the concept of Candy Crush Game. Here you can use only three rows & columns match, I will update the game soon. I Use here HTML for texting, CSS for Styling and Javascript for Event handling.
